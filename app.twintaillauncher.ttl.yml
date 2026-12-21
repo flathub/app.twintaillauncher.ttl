@@ -8,8 +8,8 @@ command: twintaillauncher
 finish-args:
   # Use x11 socket not fallback-x11 because of Honkai StarRail cutscenes wanting pure x11 socket
   - --socket=x11
-  # Use wayland socket so stuff game steamdeck gaming mode can work properly and many other stuff
- # - --socket=wayland
+  # Use wayland socket so stuff like steamdeck gaming mode can work properly and many other stuff
+  - --socket=wayland
   # Audio access so games can have audio
   - --socket=pulseaudio
   # Controlers
