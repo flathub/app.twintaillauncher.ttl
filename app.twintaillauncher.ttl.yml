@@ -507,11 +507,11 @@ modules:
       - install -Dm644 src-tauri/icons/32x32.png /app/share/icons/hicolor/32x32/apps/app.twintaillauncher.ttl.png
       - install -Dm644 src-tauri/icons/128x128@2x.png /app/share/icons/hicolor/256x256@2/apps/app.twintaillauncher.ttl.png
       - install -Dm644 app.twintaillauncher.ttl.metainfo.xml /app/share/metainfo/app.twintaillauncher.ttl.metainfo.xml
-      - install -Dm755 src-tauri/target/release/resources/winetricks /app/lib/twintaillauncher/resources/winetricks
-      - install -Dm755 src-tauri/target/release/resources/reaper /app/lib/twintaillauncher/resources/reaper
-      - install -Dm644 src-tauri/target/release/resources/hkrpg_patch.dll /app/lib/twintaillauncher/resources/hkrpg_patch.dll
-      - install -Dm644 src-tauri/target/release/resources/suspend_start.exe /app/lib/twintaillauncher/resources/suspend_start.exe
-      - cp -r src-tauri/target/release/resources/locales /app/lib/twintaillauncher/resources
+      - install -Dm755 src-tauri/resources/winetricks /app/lib/twintaillauncher/resources/winetricks
+      - install -Dm755 src-tauri/resources/reaper /app/lib/twintaillauncher/resources/reaper
+      - install -Dm644 src-tauri/resources/hkrpg_patch.dll /app/lib/twintaillauncher/resources/hkrpg_patch.dll
+      - install -Dm644 src-tauri/resources/suspend_start.exe /app/lib/twintaillauncher/resources/suspend_start.exe
+      - cp -r src-tauri/resources/locales /app/lib/twintaillauncher/resources
       - install -Dm644 LICENSE /app/share/licenses/app.twintaillauncher.ttl/LICENSE
       - desktop-file-edit --set-icon=app.twintaillauncher.ttl /app/share/applications/app.twintaillauncher.ttl.desktop
     sources:
